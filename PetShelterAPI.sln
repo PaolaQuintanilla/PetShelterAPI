@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetShelterAPI", "PetShelterAPI\PetShelterAPI.csproj", "{2749AE1D-C737-40BF-B734-0BA2B46BBBF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetShelte.Application", "PetShelte.Application\PetShelte.Application.csproj", "{FF017D14-759A-4844-BDDC-F846A1481D78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetShelter.Domain", "PetShelter.Domain\PetShelter.Domain.csproj", "{EED74E32-B43F-402C-9CD7-1A42354DD429}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetShelter.Infraestructure", "PetShelter.Infraestructure\PetShelter.Infraestructure.csproj", "{FA5E9792-5B6C-4589-9DA6-32842269B618}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetShelter.Presentation", "PetShelter.Presentation\PetShelter.Presentation.csproj", "{47358732-4E79-4B64-B977-A220E900D0F5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{B3ECD25A-D190-4745-8135-6ADA29EC5DE4}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2749AE1D-C737-40BF-B734-0BA2B46BBBF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2749AE1D-C737-40BF-B734-0BA2B46BBBF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2749AE1D-C737-40BF-B734-0BA2B46BBBF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2749AE1D-C737-40BF-B734-0BA2B46BBBF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF017D14-759A-4844-BDDC-F846A1481D78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF017D14-759A-4844-BDDC-F846A1481D78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF017D14-759A-4844-BDDC-F846A1481D78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF017D14-759A-4844-BDDC-F846A1481D78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EED74E32-B43F-402C-9CD7-1A42354DD429}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EED74E32-B43F-402C-9CD7-1A42354DD429}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EED74E32-B43F-402C-9CD7-1A42354DD429}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EED74E32-B43F-402C-9CD7-1A42354DD429}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA5E9792-5B6C-4589-9DA6-32842269B618}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA5E9792-5B6C-4589-9DA6-32842269B618}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA5E9792-5B6C-4589-9DA6-32842269B618}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA5E9792-5B6C-4589-9DA6-32842269B618}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47358732-4E79-4B64-B977-A220E900D0F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47358732-4E79-4B64-B977-A220E900D0F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47358732-4E79-4B64-B977-A220E900D0F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47358732-4E79-4B64-B977-A220E900D0F5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B465C479-4755-4EE9-AA60-38E35E938DFA}
+	EndGlobalSection
+EndGlobal
